@@ -1,0 +1,70 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f4f4f4;
+}
+
+
+header {
+background: #4A90E2;
+color: white;
+padding: 15px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+
+.auth-container {
+width: 90%;
+max-width: 350px;
+margin: 80px auto;
+padding: 20px;
+background: white;
+border-radius: 10px;
+text-align: center;
+box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+
+.auth-container input,
+.create-post textarea,
+.create-post input {
+width: 100%;
+padding: 10px;
+margin: 10px 0;
+border-radius: 6px;
+border: 1px solid #ccc;
+}
+
+
+button {
+width: 100%;
+padding: 10px;
+background: #4A90E2;
+color: white;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+}
+
+
+button:hover {
+background: #357ABD;
+}
+
+
+.create-post {
+width: 90%;
+max-width: 600px;
+margin: 20px auto;
+background: white;
+padding: 15px;
+border-radius: 10px;
+box-shadow: 0px 0px 5px rgba(0,0,0,0.1);
+}
+
+
+.controls {
+width: 90%;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Feed</title>
+    <link rel="stylesheet" href="feed.css">
+</head>
+<body>
+    <header class="header">
+        <h2>Welcome, <span id="username"></span></h2>
+         <!-- Dark/Light toggle button -->
+    <button id="themeToggle" class="theme-btn">🌙</button>
+
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+    </header>
+
+    <section class="create-post">
+        <textarea id="postText" placeholder="Write something..."></textarea>
+        <input type="text" id="postImage" placeholder="Image URL (optional)">
+        <button id="postBtn">Post</button>
+    </section>
+
+    <section class="search-sort">
+        <input type="text" id="searchInput" placeholder="Search posts...">
+
+        <select id="sortSelect">
+            <option value="latest">Latest First</option>
+            <option value="oldest">Oldest First</option>
+            <option value="liked">Most Liked</option>
+        </select>
+    </section>
+
+    <section id="feedContainer" class="feed"></section>
+
+    <script src="feed.js"></script>
+</body>
+</html>
